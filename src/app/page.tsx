@@ -91,6 +91,8 @@ export default function Page() {
 
   const resultImageSrc =
     resultImageByRank[rankKey] ?? "/images/result-tourist.png";
+  
+  const MOToyawataBotX = "https://x.com/motoyawata__bot";
   // --- X(Twitter) share ---
   const shareText = encodeURIComponent(
     `【本八幡チェッカー】\n` +
@@ -342,6 +344,21 @@ export default function Page() {
                 <span className="font-semibold">あなたのスコア</span>
                 <span className="font-extrabold tabular-nums">{totalScore}</span>
               </div>
+              {rankKey === "tourist" && (
+  <div className="mt-4 rounded-xl border border-black/10 bg-white p-4 text-sm">
+    <p className="mb-2 font-semibold">
+      まずは本八幡Botをフォローしよう
+    </p>
+    <a
+      href={MOToyawataBotX}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="inline-block text-black underline underline-offset-4 hover:opacity-70"
+    >
+      👉 本八幡Bot（X）
+    </a>
+  </div>
+)}
               <div className="mt-2 text-xs text-neutral-600">
                 ※スコアはシンプルに合計しています（マイナスあり）
               </div>
